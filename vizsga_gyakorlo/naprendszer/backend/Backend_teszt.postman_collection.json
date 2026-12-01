@@ -1,0 +1,100 @@
+{
+  "info": {
+    "name": "Backend teszt",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000/api"
+    },
+    {
+      "key": "planetId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Bolygók",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/bolygok",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Típusok",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/tipusok",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Új bolygó",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/ujbolygo",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"neve\": \"Tesztbolygó\", \"tipus_id\": 1, \"tomeg\": 1, \"egyenlitori_sugar\": 1, \"holdak_szama\": 0, \"nap_tavolsag\": 3, \"fold_tavolsag\": 2, \"leiras\": \"Teszt\"}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));",
+              "if(pm.response.code===201) pm.collectionVariables.set(\"planetId\",pm.response.json().insertId);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Törlés",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/torles?id={{planetId}}",
+        "header": []
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
