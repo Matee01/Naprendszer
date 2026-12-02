@@ -4,4 +4,4 @@ workspace:
 
 localResources:
   collections:
-    - ..\vizsga_gyakorlo\naprendszer\backend\Backend_teszt.postman_collection.json
+    - ./backend/Backend_teszt.postman_collection.json
