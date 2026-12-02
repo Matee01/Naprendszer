@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 67171fe3-6346-40a3-821f-7562f8ef7f93
+
+localResources:
+  collections:
+    - ..\vizsga_gyakorlo\naprendszer\backend\Backend_teszt.postman_collection.json

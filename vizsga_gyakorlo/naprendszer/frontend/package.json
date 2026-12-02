@@ -1,1 +1,16 @@
-{"name":"naprendszer-frontend","version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build"},"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","react-router-dom":"^6.28.1","bootstrap":"^5.3.3","vite":"^6.0.5"}}
+{
+    "name": "naprendszer-frontend",
+    "version": "1.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build"
+    },
+    "dependencies": {
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1",
+        "react-router-dom": "^6.28.1",
+        "bootstrap": "^5.3.3",
+        "vite": "^6.0.5"
+    }
+}
