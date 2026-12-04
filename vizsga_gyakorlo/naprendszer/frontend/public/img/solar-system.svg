@@ -1,1 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650"><rect width="1200" height="650" fill="#080c18"/><circle cx="340" cy="340" r="160" fill="#da782c"/><circle cx="540" cy="300" r="16" fill="#a6a19c"/><circle cx="620" cy="380" r="28" fill="#e4c28c"/><circle cx="700" cy="460" r="40" fill="#468cda"/><circle cx="780" cy="300" r="52" fill="#bd593b"/><circle cx="860" cy="380" r="16" fill="#d5aa86"/><circle cx="940" cy="460" r="28" fill="#e5c78b"/><circle cx="1020" cy="300" r="40" fill="#8ad3d6"/><circle cx="1100" cy="380" r="52" fill="#416fc5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650">
+  <rect width="1200" height="650" fill="#080c18"/>
+
+  <!-- Nap -->
+  <circle cx="340" cy="340" r="160" fill="#da782c"/>
+
+  <!-- Merkúr -->
+  <circle cx="540" cy="300" r="16" fill="#a6a19c"/>
+
+  <!-- Vénusz -->
+  <circle cx="620" cy="380" r="28" fill="#e4c28c"/>
+
+  <!-- Föld -->
+  <circle cx="700" cy="460" r="40" fill="#468cda"/>
+
+  <!-- Mars -->
+  <circle cx="780" cy="300" r="52" fill="#bd593b"/>
+
+  <!-- Jupiter -->
+  <circle cx="860" cy="380" r="16" fill="#d5aa86"/>
+
+  <!-- Szaturnusz -->
+  <circle cx="940" cy="460" r="28" fill="#e5c78b"/>
+
+  <!-- Uránusz -->
+  <circle cx="1020" cy="300" r="40" fill="#8ad3d6"/>
+
+  <!-- Neptunusz -->
+  <circle cx="1100" cy="380" r="52" fill="#416fc5"/>
+</svg>
